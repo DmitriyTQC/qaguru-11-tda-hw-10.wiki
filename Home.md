@@ -8,6 +8,6 @@ Job -> c11-lifetesting-unit10-hw-jenkins-demoqa
 branch -> "hw11"  
 Job -> https://jenkins.autotests.cloud/job/c11-lifetesting-unit11-hw/  
   
-Урок 12 отправка уведомлений:  
+Урок 12 отправка уведомлений о прогоне тестов в телеграм:  
 branch -> "hw12-notification-telegram-bot"  
 Job -> https://jenkins.autotests.cloud/job/c11-lifetesting-unit12-hw/  

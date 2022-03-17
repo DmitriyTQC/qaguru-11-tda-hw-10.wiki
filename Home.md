@@ -1,6 +1,6 @@
 Welcome to the qaguru-11-tda-hw-10 wiki!
 
-Урок 10 Первая сборка в Jenkins:
+Урок 10 Первая сборка в Jenkins:\n
 master
 Job -> c11-lifetesting-unit10-hw-jenkins-demoqa
 
